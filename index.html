@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App To-Do</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Contenedor de la App To-Do -->
+    <div class="container">
+      <header>
+        <!-- Día, número de dia -->
+        <h3 id="dia"></h3>
+
+        <!-- Mes -->
+        <p id="mes"></p>
+      </header>
+
+      <ul class="lista-tareas">
+        <!-- (li) y (checkbox)-->
+      </ul>
+      <button id="agregar-tarea" class="agregar-tarea">Añadir tarea</button>
+    </div>
+
+    <!-- Ventana Modal para agregar tareas -->
+    <div id="ventana-modal" class="ventana-modal hidden">
+      <div id="modal" class="modal">
+        <h3>Añade una tarea</h3>
+        <input
+          type="text"
+          id="nueva-tarea"
+          class="nueva-tarea"
+          placeholder="Añade una tarea aquí"
+        />
+        <button id="btn-confirmar-tarea" class="btn-confirmar-tarea">
+          Añadir
+        </button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
