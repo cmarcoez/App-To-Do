@@ -24,13 +24,22 @@ body {
 }
 
 header {
-  margin-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 header p {
   font-size: 1em;
   color: #666;
   margin: 5px 0 0 0;
+}
+
+/* Estilos de la línea separadora */
+
+.separador {
+  border: none;
+  height: 1px;
+  background-color: #c7c7fc;
+  margin: 20px 0;
 }
 
 /* Estilos de la lista de tareas */
@@ -75,12 +84,13 @@ header p {
   background-color: #7678ed;
   color: white;
   border: none;
-  border-radius: 100px;
-  width: 150px;
+  border-radius: 5px;
+  width: 400px;
   height: 43px;
-  font-size: 19px;
+  font-size: 18px;
   cursor: pointer;
   margin: 0 auto;
+  margin-top: 30px;
   display: block;
 }
 
@@ -135,7 +145,7 @@ header p {
   background-color: #7678ed;
   color: white;
   border: none;
-  border-radius: 100px;
+  border-radius: 5px;
   cursor: pointer;
   font-size: 1em;
 }
